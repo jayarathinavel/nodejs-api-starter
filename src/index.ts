@@ -1,6 +1,6 @@
-import express from 'express';
-import dotenv from 'dotenv';
-import cors from 'cors';
+import * as express from 'express';
+import * as dotenv from 'dotenv';
+import * as cors from 'cors';
 import routes from './routes';
 
 dotenv.config();
